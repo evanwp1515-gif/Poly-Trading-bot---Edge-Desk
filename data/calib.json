@@ -1,15 +1,15 @@
 {
- "at": "2026-11-29T01:21:52.412433+00:00",
+ "at": "2026-11-29T22:42:40.871823+00:00",
  "stations": {
   "CYYZ": {
    "high": {
-    "biasF": 1.16,
-    "residF": 1.57,
+    "biasF": 1.18,
+    "residF": 1.55,
     "n": 21
    },
    "low": {
-    "biasF": -0.13,
-    "residF": 1.67,
+    "biasF": -0.07,
+    "residF": 1.66,
     "n": 21
    }
   },
@@ -27,20 +27,20 @@
   },
   "EFHK": {
    "high": {
-    "biasF": 0.11,
+    "biasF": 0.13,
     "residF": 0.8,
-    "n": 21
+    "n": 20
    },
    "low": {
-    "biasF": -0.52,
-    "residF": 1.95,
-    "n": 21
+    "biasF": -0.47,
+    "residF": 1.98,
+    "n": 20
    }
   },
   "EGLC": {
    "high": {
     "biasF": 0.55,
-    "residF": 1.07,
+    "residF": 1.06,
     "n": 21
    },
    "low": {
@@ -68,92 +68,92 @@
     "n": 21
    },
    "low": {
-    "biasF": -1.28,
-    "residF": 1.71,
+    "biasF": -1.27,
+    "residF": 1.72,
     "n": 21
    }
   },
   "FACT": {
    "high": {
     "biasF": -0.7,
-    "residF": 1.53,
-    "n": 21
+    "residF": 1.57,
+    "n": 20
    },
    "low": {
-    "biasF": -0.08,
-    "residF": 1.96,
-    "n": 21
+    "biasF": 0.03,
+    "residF": 1.89,
+    "n": 20
    }
   },
   "KATL": {
    "high": {
-    "biasF": 0.88,
+    "biasF": 0.89,
     "residF": 0.85,
     "n": 21
    },
    "low": {
-    "biasF": 0.25,
-    "residF": 1.29,
+    "biasF": 0.37,
+    "residF": 1.25,
     "n": 21
    }
   },
   "KAUS": {
    "high": {
-    "biasF": 0.39,
-    "residF": 1.55,
+    "biasF": 0.56,
+    "residF": 1.6,
     "n": 21
    },
    "low": {
-    "biasF": -1.94,
-    "residF": 1.8,
+    "biasF": -2.01,
+    "residF": 1.81,
     "n": 21
    }
   },
   "KBKF": {
    "high": {
-    "biasF": 1.64,
-    "residF": 1.37,
+    "biasF": 1.71,
+    "residF": 1.42,
     "n": 21
    },
    "low": {
-    "biasF": 1.79,
+    "biasF": 1.82,
     "residF": 2.09,
     "n": 21
    }
   },
   "KDAL": {
    "high": {
-    "biasF": 1.68,
-    "residF": 0.97,
+    "biasF": 1.7,
+    "residF": 0.98,
     "n": 21
    },
    "low": {
-    "biasF": 0.5,
-    "residF": 1.15,
+    "biasF": 0.51,
+    "residF": 1.14,
     "n": 21
    }
   },
   "KHOU": {
    "high": {
-    "biasF": 0.71,
-    "residF": 1.32,
+    "biasF": 0.76,
+    "residF": 1.34,
     "n": 21
    },
    "low": {
-    "biasF": 0.09,
-    "residF": 0.96,
+    "biasF": 0.06,
+    "residF": 1.0,
     "n": 21
    }
   },
   "KLAX": {
    "high": {
-    "biasF": -0.11,
-    "residF": 0.8,
+    "biasF": -0.02,
+    "residF": 0.86,
     "n": 21
    },
    "low": {
-    "biasF": 3.03,
-    "residF": 1.47,
+    "biasF": 3.09,
+    "residF": 1.45,
     "n": 21
    }
   },
@@ -164,56 +164,56 @@
     "n": 21
    },
    "low": {
-    "biasF": 3.37,
-    "residF": 2.61,
+    "biasF": 3.36,
+    "residF": 2.62,
     "n": 21
    }
   },
   "KMIA": {
    "high": {
-    "biasF": 0.11,
-    "residF": 0.96,
+    "biasF": 0.15,
+    "residF": 0.97,
     "n": 21
    },
    "low": {
-    "biasF": 1.46,
-    "residF": 1.44,
+    "biasF": 1.47,
+    "residF": 1.45,
     "n": 21
    }
   },
   "KORD": {
    "high": {
-    "biasF": 0.95,
+    "biasF": 0.98,
     "residF": 0.8,
     "n": 21
    },
    "low": {
-    "biasF": 0.73,
+    "biasF": 0.69,
     "residF": 1.02,
     "n": 21
    }
   },
   "KSEA": {
    "high": {
-    "biasF": 1.45,
-    "residF": 1.58,
+    "biasF": 1.37,
+    "residF": 1.68,
     "n": 21
    },
    "low": {
-    "biasF": 0.86,
-    "residF": 1.01,
+    "biasF": 0.76,
+    "residF": 1.08,
     "n": 21
    }
   },
   "KSFO": {
    "high": {
-    "biasF": 0.21,
-    "residF": 1.11,
+    "biasF": 0.09,
+    "residF": 1.03,
     "n": 21
    },
    "low": {
-    "biasF": 0.13,
-    "residF": 0.99,
+    "biasF": 0.16,
+    "residF": 1.01,
     "n": 21
    }
   },
@@ -255,217 +255,217 @@
   },
   "LLBG": {
    "high": {
-    "biasF": 0.52,
-    "residF": 1.02,
-    "n": 21
+    "biasF": 0.42,
+    "residF": 0.91,
+    "n": 20
    },
    "low": {
-    "biasF": -1.45,
+    "biasF": -1.5,
     "residF": 1.65,
-    "n": 21
+    "n": 20
    }
   },
   "LTAC": {
    "high": {
-    "biasF": 0.57,
-    "residF": 2.32,
-    "n": 21
+    "biasF": 0.59,
+    "residF": 2.37,
+    "n": 20
    },
    "low": {
-    "biasF": -2.56,
-    "residF": 3.1,
-    "n": 21
+    "biasF": -2.61,
+    "residF": 3.15,
+    "n": 20
    }
   },
   "LTFM": {
    "high": {
-    "biasF": 1.1,
-    "residF": 1.22,
-    "n": 21
+    "biasF": 1.16,
+    "residF": 1.18,
+    "n": 20
    },
    "low": {
-    "biasF": -0.35,
-    "residF": 1.82,
-    "n": 21
+    "biasF": -0.3,
+    "residF": 1.86,
+    "n": 20
    }
   },
   "MMMX": {
    "high": {
-    "biasF": -0.35,
-    "residF": 1.61,
+    "biasF": -0.34,
+    "residF": 1.6,
     "n": 21
    },
    "low": {
-    "biasF": -1.08,
-    "residF": 1.73,
+    "biasF": -0.85,
+    "residF": 1.5,
     "n": 21
    }
   },
   "MPMG": {
    "high": {
-    "biasF": 0.5,
-    "residF": 1.24,
+    "biasF": 0.62,
+    "residF": 1.19,
     "n": 21
    },
    "low": {
-    "biasF": 0.45,
-    "residF": 1.08,
+    "biasF": 0.47,
+    "residF": 1.09,
     "n": 21
    }
   },
   "NZWN": {
    "high": {
-    "biasF": 1.49,
-    "residF": 1.41,
+    "biasF": 1.47,
+    "residF": 1.39,
     "n": 21
    },
    "low": {
-    "biasF": 1.08,
-    "residF": 1.15,
+    "biasF": 1.09,
+    "residF": 1.17,
     "n": 21
    }
   },
   "OEJN": {
    "high": {
-    "biasF": 1.34,
-    "residF": 1.12,
-    "n": 21
+    "biasF": 1.29,
+    "residF": 1.13,
+    "n": 20
    },
    "low": {
-    "biasF": 1.83,
-    "residF": 0.95,
-    "n": 21
+    "biasF": 1.9,
+    "residF": 0.84,
+    "n": 20
    }
   },
   "OPKC": {
    "high": {
-    "biasF": 0.97,
-    "residF": 1.24,
-    "n": 21
+    "biasF": 0.92,
+    "residF": 1.26,
+    "n": 20
    },
    "low": {
-    "biasF": -1.96,
-    "residF": 2.46,
-    "n": 21
+    "biasF": -1.89,
+    "residF": 2.51,
+    "n": 20
    }
   },
   "RCSS": {
    "high": {
-    "biasF": 2.42,
-    "residF": 1.74,
-    "n": 21
+    "biasF": 2.38,
+    "residF": 1.78,
+    "n": 20
    },
    "low": {
-    "biasF": 1.08,
+    "biasF": 1.02,
     "residF": 1.1,
-    "n": 21
+    "n": 20
    }
   },
   "RJTT": {
    "high": {
-    "biasF": 1.01,
+    "biasF": 1.04,
     "residF": 1.21,
     "n": 21
    },
    "low": {
-    "biasF": 1.66,
-    "residF": 1.25,
+    "biasF": 1.8,
+    "residF": 1.48,
     "n": 21
    }
   },
   "RKPK": {
    "high": {
-    "biasF": 0.52,
-    "residF": 1.93,
-    "n": 21
+    "biasF": 0.57,
+    "residF": 1.95,
+    "n": 20
    },
    "low": {
-    "biasF": -1.23,
-    "residF": 2.96,
-    "n": 21
+    "biasF": -1.09,
+    "residF": 2.94,
+    "n": 20
    }
   },
   "RKSI": {
    "high": {
-    "biasF": 0.3,
-    "residF": 1.92,
+    "biasF": -0.0,
+    "residF": 3.02,
     "n": 21
    },
    "low": {
-    "biasF": -1.02,
-    "residF": 1.26,
+    "biasF": -1.16,
+    "residF": 1.19,
     "n": 21
    }
   },
   "RPLL": {
    "high": {
-    "biasF": 1.21,
-    "residF": 0.92,
-    "n": 21
+    "biasF": 1.14,
+    "residF": 0.89,
+    "n": 20
    },
    "low": {
-    "biasF": 0.12,
-    "residF": 1.31,
-    "n": 21
+    "biasF": 0.19,
+    "residF": 1.29,
+    "n": 20
    }
   },
   "SAEZ": {
    "high": {
-    "biasF": 1.24,
-    "residF": 2.28,
+    "biasF": 1.39,
+    "residF": 2.14,
     "n": 21
    },
    "low": {
-    "biasF": -2.43,
-    "residF": 2.92,
+    "biasF": -2.25,
+    "residF": 2.86,
     "n": 21
    }
   },
   "SBGR": {
    "high": {
-    "biasF": 1.62,
-    "residF": 1.9,
+    "biasF": 1.46,
+    "residF": 2.16,
     "n": 21
    },
    "low": {
-    "biasF": 0.97,
+    "biasF": 0.94,
     "residF": 1.53,
     "n": 21
    }
   },
   "UUWW": {
    "high": {
-    "biasF": 0.42,
-    "residF": 0.83,
-    "n": 21
+    "biasF": 0.41,
+    "residF": 0.84,
+    "n": 20
    },
    "low": {
-    "biasF": 1.13,
-    "residF": 1.24,
-    "n": 21
+    "biasF": 1.14,
+    "residF": 1.27,
+    "n": 20
    }
   },
   "VILK": {
    "high": {
-    "biasF": 0.18,
-    "residF": 1.02,
-    "n": 21
+    "biasF": 0.08,
+    "residF": 0.85,
+    "n": 20
    },
    "low": {
     "biasF": -1.01,
-    "residF": 1.5,
-    "n": 21
+    "residF": 1.53,
+    "n": 20
    }
   },
   "WMKK": {
    "high": {
-    "biasF": 2.04,
-    "residF": 2.12,
+    "biasF": 1.76,
+    "residF": 2.91,
     "n": 21
    },
    "low": {
-    "biasF": -0.0,
-    "residF": 1.33,
+    "biasF": -0.01,
+    "residF": 1.34,
     "n": 21
    }
   },
@@ -476,105 +476,105 @@
     "n": 21
    },
    "low": {
-    "biasF": 0.45,
-    "residF": 1.02,
+    "biasF": 0.36,
+    "residF": 1.1,
     "n": 21
    }
   },
   "ZBAA": {
    "high": {
-    "biasF": 1.64,
-    "residF": 1.49,
+    "biasF": 0.89,
+    "residF": 4.12,
     "n": 21
    },
    "low": {
-    "biasF": -2.04,
-    "residF": 2.33,
+    "biasF": -2.23,
+    "residF": 2.05,
     "n": 21
    }
   },
   "ZGGG": {
    "high": {
-    "biasF": 2.43,
-    "residF": 1.53,
+    "biasF": 1.66,
+    "residF": 3.94,
     "n": 21
    },
    "low": {
-    "biasF": 2.53,
-    "residF": 1.14,
+    "biasF": 2.54,
+    "residF": 1.15,
     "n": 21
    }
   },
   "ZGSZ": {
    "high": {
-    "biasF": 0.04,
-    "residF": 1.81,
+    "biasF": -0.29,
+    "residF": 2.59,
     "n": 21
    },
    "low": {
-    "biasF": 1.21,
-    "residF": 1.46,
+    "biasF": 1.23,
+    "residF": 1.47,
     "n": 21
    }
   },
   "ZHHH": {
    "high": {
-    "biasF": 0.13,
-    "residF": 1.47,
-    "n": 21
+    "biasF": 0.18,
+    "residF": 1.48,
+    "n": 20
    },
    "low": {
-    "biasF": -0.09,
-    "residF": 1.85,
-    "n": 21
+    "biasF": -0.15,
+    "residF": 1.86,
+    "n": 20
    }
   },
   "ZSPD": {
    "high": {
-    "biasF": 1.28,
-    "residF": 0.98,
+    "biasF": 0.89,
+    "residF": 2.61,
     "n": 21
    },
    "low": {
-    "biasF": -0.82,
-    "residF": 1.86,
+    "biasF": -0.85,
+    "residF": 1.87,
     "n": 21
    }
   },
   "ZSQD": {
    "high": {
-    "biasF": 0.36,
-    "residF": 1.14,
-    "n": 21
+    "biasF": 0.3,
+    "residF": 1.12,
+    "n": 20
    },
    "low": {
-    "biasF": -0.47,
-    "residF": 2.22,
-    "n": 21
+    "biasF": -0.5,
+    "residF": 2.27,
+    "n": 20
    }
   },
   "ZUCK": {
    "high": {
     "biasF": 1.0,
-    "residF": 1.92,
-    "n": 21
+    "residF": 1.97,
+    "n": 20
    },
    "low": {
-    "biasF": 1.51,
-    "residF": 1.44,
-    "n": 21
+    "biasF": 1.52,
+    "residF": 1.47,
+    "n": 20
    }
   },
   "ZUUU": {
    "high": {
-    "biasF": 0.96,
-    "residF": 2.17,
-    "n": 21
+    "biasF": 1.02,
+    "residF": 2.19,
+    "n": 20
    },
    "low": {
-    "biasF": 1.02,
-    "residF": 2.21,
-    "n": 21
+    "biasF": 1.12,
+    "residF": 2.17,
+    "n": 20
    }
   }
  }
